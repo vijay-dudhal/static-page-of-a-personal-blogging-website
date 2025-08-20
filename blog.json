@@ -1,0 +1,20 @@
+[
+    {
+        "title": "Getting Started with Web Dev",
+        "description": "Learn how to start your web development journey with simple steps.",
+        "image": "https://picsum.photos/600/400?random=1",
+        "link": "#"
+    },
+    {
+        "title": "Top 5 JavaScript Tips",
+        "description": "Boost your coding skills with these must-know JavaScript tricks.",
+        "image": "https://picsum.photos/600/400?random=2",
+        "link": "#"
+    },
+    {
+        "title": "Why Blogging Matters",
+        "description": "Discover how blogging can improve your career and personal growth.",
+        "image": "https://picsum.photos/600/400?random=3",
+        "link": "#"
+    }
+]
